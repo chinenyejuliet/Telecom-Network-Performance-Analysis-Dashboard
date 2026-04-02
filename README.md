@@ -65,6 +65,7 @@ This project addresses these challenges by creating an interactive performance m
  - Time-based variables such as year, month and day were examined
  - Standardized date format
  - Created a dedicated Date dimension table to enable complete and reliable time-series analysis across the dataset.
+ - This dataset has no missing values.
 
 ***
 ## Dashboard Features
